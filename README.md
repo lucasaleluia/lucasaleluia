@@ -3,7 +3,7 @@
 ## Desenvolvedor de Software · Back-end
 
 Desenvolvo sistemas web para o setor de eventos (feiras, congressos e exposições), com foco em back-end em Go.
-Antes do desenvolvimento, passei pelo Exército e pelo suporte técnico, o que me deu visão da operação que o software precisa atender.
+Antes do desenvolvimento, passei pela Marinha e pelo suporte técnico, o que me deu visão da operação que o software precisa atender.
 
 ### 💻 O que sei fazer
 - 🔧 APIs em **Go** com contrato **OpenAPI**, autenticação, permissões e sistemas multi-cliente
